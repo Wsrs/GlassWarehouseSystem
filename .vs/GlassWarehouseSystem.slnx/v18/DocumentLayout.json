@@ -1,148 +1,220 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Glass\\5.14\\GlassWarehouseSystem\\",
+  "WorkspaceRootPath": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\inboundwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\inboundwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\inboundwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\inboundwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\quanjvcanshu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\quanjvcanshu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\cagedashboardwindowb.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\cagedashboardwindowb.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\controlplcuser1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\controlplcuser1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\data\\warehousedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\data\\warehousedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\viewmodels\\cagelayerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\viewmodels\\cagelayerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\cagedashboardwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\cagedashboardwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\systemsettingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\systemsettingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\config\\localsystemsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\config\\localsystemsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\config\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\config\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\config\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\services\\redishelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\redishelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\inboundwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\inboundwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\config\\localsystemconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\config\\localsystemconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\printwindowdraggable_improved.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\printwindowdraggable_improved.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\services\\cagefinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\cagefinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\cage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\cage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\services\\cachequeryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\cachequeryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\models\\outboundtaskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\outboundtaskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\services\\planservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\planservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\models\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\inboundwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\inboundwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\services\\outboundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\outboundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\services\\inboundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\inboundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\models\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\outboundwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\outboundwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\models\\othermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\othermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\models\\materialstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\materialstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\outboundwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\outboundwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\outboundwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\config_result.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\config_result.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\licensewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\licensewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\config_final.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\config_final.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\printwindowdraggable_improved.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\printwindowdraggable_improved.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\services\\redishelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\redishelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\cagelayermanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\cagelayermanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\glasswarehousesystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\glasswarehousesystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\measurementplatformhmiwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\measurementplatformhmiwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\barcodepopupwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\barcodepopupwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\logwindow1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\logwindow1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\quanjvcanshu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\quanjvcanshu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\viewmodels\\cagelayerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\viewmodels\\cagelayerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\systemsettingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\systemsettingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E6D49F0-CCB6-943F-1375-49779CF0DF26}|GlassWarehouseSystem\\TestInboundFlow\\TestInboundFlow.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\testinboundflow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E6D49F0-CCB6-943F-1375-49779CF0DF26}|GlassWarehouseSystem\\TestInboundFlow\\TestInboundFlow.csproj|solutionrelative:glasswarehousesystem\\testinboundflow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\models\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|d:\\glass\\5.14\\glasswarehousesystem\\glasswarehousesystem\\services\\shiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\cagedashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\cagedashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\cagedashboardwindowb.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\cagedashboardwindowb.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\historymaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\historymaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\data\\warehousedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\data\\warehousedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\systemsettingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\systemsettingswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\config\\localsystemsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\config\\localsystemsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\config\\localsystemconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\config\\localsystemconfigservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\measurementplatformhmiwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\measurementplatformhmiwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\canshuguanli.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\canshuguanli.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\config_final.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\config_final.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\config_result.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\config_result.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\services\\outboundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\outboundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\services\\inboundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\inboundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\services\\plcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\plcclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\services\\cachequeryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\cachequeryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\configrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\configrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\\u4E8C\u7EF4\u7801.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\\u4E8C\u7EF4\u7801.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\barcodepopupwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\barcodepopupwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\controlplcuser1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\controlplcuser1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\services\\cagefinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\cagefinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\outboundtaskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\outboundtaskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\othermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\othermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\materialstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\materialstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\printwindowdraggable_improved.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\printwindowdraggable_improved.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\models\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\models\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|c:\\users\\wrst\\desktop\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem_\u5408\u5E76\\glasswarehousesystem\\services\\shiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4E71BBF6-F4AB-6920-45B3-0D1F6B84E1EA}|GlassWarehouseSystem\\GlassWarehouseSystem.csproj|solutionrelative:glasswarehousesystem\\services\\shiftservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
     {
-      "Orientation": 0,
+      "Orientation": 1,
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "DockedHeight": 200,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Bookmark",
@@ -161,84 +233,437 @@
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CageDashboardWindowB.xaml.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\CageDashboardWindowB.xaml.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\CageDashboardWindowB.xaml.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\CageDashboardWindowB.xaml.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\CageDashboardWindowB.xaml.cs",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAAwGUAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T07:42:41.527Z"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{605322a2-17ae-43f4-b60f-766556e46c87}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "WarehouseDbContext.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Data\\WarehouseDbContext.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Data\\WarehouseDbContext.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Data\\WarehouseDbContext.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\Data\\WarehouseDbContext.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAxwFwAAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T06:41:05.813Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CageLayerViewModel.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\ViewModels\\CageLayerViewModel.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\ViewModels\\CageLayerViewModel.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\ViewModels\\CageLayerViewModel.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\ViewModels\\CageLayerViewModel.cs",
-              "ViewState": "AgIAAJ4AAAAAAAAAAAAAwK0AAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-20T07:52:11.965Z"
+              "DocumentIndex": 8,
+              "Title": "LicenseWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\LicenseWindow.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\LicenseWindow.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\LicenseWindow.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\LicenseWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T15:00:35.409Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "InboundWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\InboundWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\InboundWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\InboundWindow.xaml.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\InboundWindow.xaml.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAqwPcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T08:20:04.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "InboundWindow.xaml",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\InboundWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\InboundWindow.xaml",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\InboundWindow.xaml",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\InboundWindow.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\InboundWindow.xaml",
               "RelativeToolTip": "GlassWarehouseSystem\\InboundWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-04-28T01:53:18.24Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "InboundWindow.xaml.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\InboundWindow.xaml.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\InboundWindow.xaml.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\InboundWindow.xaml.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\InboundWindow.xaml.cs",
-              "ViewState": "AgIAAHwAAAAAAAAAAAAywIQAAABkAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\App.xaml.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\App.xaml.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\App.xaml.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAywBsAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-21T08:20:04.216Z",
+              "WhenOpened": "2026-05-20T07:40:49.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\AssemblyInfo.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T04:21:39.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlanService.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\PlanService.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\PlanService.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\PlanService.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Services\\PlanService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T03:41:19.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Config\\AppConfig.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Config\\AppConfig.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Config\\AppConfig.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Config\\AppConfig.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAjwC4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T09:00:25.534Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cage.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Cage.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\Cage.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Cage.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Models\\Cage.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T18:48:24.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OutboundWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\OutboundWindow.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\OutboundWindow.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\OutboundWindow.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\OutboundWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T13:55:59.938Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "PrintWindowDraggable_Improved.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-05T05:56:49.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CageLayerManagementWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\CageLayerManagementWindow.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\CageLayerManagementWindow.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\CageLayerManagementWindow.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\CageLayerManagementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T17:35:03.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RedisHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\RedisHelper.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\RedisHelper.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\RedisHelper.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Services\\RedisHelper.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIAywBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T05:39:36.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GlassWarehouseSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\GlassWarehouseSystem.csproj",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\GlassWarehouseSystem.csproj",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\GlassWarehouseSystem.csproj",
+              "RelativeToolTip": "GlassWarehouseSystem\\GlassWarehouseSystem.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T18:07:27.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LogWindow1.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\LogWindow1.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\LogWindow1.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\LogWindow1.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\LogWindow1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-28T12:22:26.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Layer.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Layer.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\Layer.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Layer.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Models\\Layer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T18:48:35.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BarcodePopupWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\BarcodePopupWindow.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\BarcodePopupWindow.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\BarcodePopupWindow.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\BarcodePopupWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T17:35:04.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SystemSettingsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\SystemSettingsWindow.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\SystemSettingsWindow.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\SystemSettingsWindow.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\SystemSettingsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T07:13:22.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\TestInboundFlow\\Program.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\TestInboundFlow\\Program.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\TestInboundFlow\\Program.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\TestInboundFlow\\Program.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwIMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T14:47:30.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CanShuGuanLi.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\CanShuGuanLi.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\CanShuGuanLi.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\CanShuGuanLi.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\CanShuGuanLi.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-26T14:52:04.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HistoryMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\HistoryMaterial.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\HistoryMaterial.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\HistoryMaterial.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Models\\HistoryMaterial.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAWwD0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T11:00:34.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OutboundService.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\OutboundService.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\OutboundService.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\OutboundService.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Services\\OutboundService.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAlwH0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T10:34:17.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PlcClient.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\PlcClient.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\PlcClient.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\PlcClient.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Services\\PlcClient.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T01:13:17.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BarcodePopupWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\BarcodePopupWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\BarcodePopupWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\BarcodePopupWindow.xaml.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\BarcodePopupWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T06:59:44.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "InboundService.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\InboundService.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\InboundService.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\InboundService.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Services\\InboundService.cs",
+              "ViewState": "AgIAAC8BAAAAAAAAAAAlwDoBAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:56:18.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CacheQueryService.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\CacheQueryService.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\CacheQueryService.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\CacheQueryService.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Services\\CacheQueryService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwBsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T05:47:17.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "Quanjvcanshu.xaml.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Quanjvcanshu.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Quanjvcanshu.xaml.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Quanjvcanshu.xaml.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Quanjvcanshu.xaml.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Quanjvcanshu.xaml.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Quanjvcanshu.xaml.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAA0wCEAAAALAAAAAAAAAA==",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAuwHYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-21T07:12:08.468Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 30,
+              "Title": "LocalSystemConfigService.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Config\\LocalSystemConfigService.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Config\\LocalSystemConfigService.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Config\\LocalSystemConfigService.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Config\\LocalSystemConfigService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:49:08.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MeasurementPlatformHmiWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\MeasurementPlatformHmiWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\MeasurementPlatformHmiWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\MeasurementPlatformHmiWindow.xaml.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\MeasurementPlatformHmiWindow.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:54:50.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LocalSystemSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Config\\LocalSystemSettings.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Config\\LocalSystemSettings.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Config\\LocalSystemSettings.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Config\\LocalSystemSettings.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAArwCsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:48:58.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SystemSettingsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\SystemSettingsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\SystemSettingsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\SystemSettingsWindow.xaml.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\SystemSettingsWindow.xaml.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAuwBgBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:38:42.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ConfigRow.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\ConfigRow.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\ConfigRow.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\ConfigRow.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Models\\ConfigRow.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAABCwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T07:51:57.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MeasurementPlatformHmiWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\MeasurementPlatformHmiWindow.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\MeasurementPlatformHmiWindow.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\MeasurementPlatformHmiWindow.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\MeasurementPlatformHmiWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T07:56:15.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "\u4E8C\u7EF4\u7801.png",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\\u4E8C\u7EF4\u7801.png",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\\u4E8C\u7EF4\u7801.png",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\\u4E8C\u7EF4\u7801.png",
+              "RelativeToolTip": "GlassWarehouseSystem\\\u4E8C\u7EF4\u7801.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-05-25T10:18:36.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CageDashboardWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\CageDashboardWindow.xaml",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\CageDashboardWindow.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\CageDashboardWindow.xaml",
+              "RelativeToolTip": "GlassWarehouseSystem\\CageDashboardWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T07:00:19.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CageLayerViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\ViewModels\\CageLayerViewModel.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\ViewModels\\CageLayerViewModel.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\ViewModels\\CageLayerViewModel.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\ViewModels\\CageLayerViewModel.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAwwJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T07:52:11.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WarehouseDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Data\\WarehouseDbContext.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Data\\WarehouseDbContext.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Data\\WarehouseDbContext.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\Data\\WarehouseDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:41:05.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
               "Title": "ControlPlcUser1.xaml.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\ControlPlcUser1.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\ControlPlcUser1.xaml.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\ControlPlcUser1.xaml.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\ControlPlcUser1.xaml.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\ControlPlcUser1.xaml.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\ControlPlcUser1.xaml.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAgwBUAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -246,71 +671,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CageDashboardWindow.xaml.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\CageDashboardWindow.xaml.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\CageDashboardWindow.xaml.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\CageDashboardWindow.xaml.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\CageDashboardWindow.xaml.cs",
-              "ViewState": "AgIAAAcBAAAAAAAAAAAAwBABAAAfAAAAAAAAAA==",
+              "DocumentIndex": 24,
+              "Title": "CageDashboardWindowB.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\CageDashboardWindowB.xaml.cs",
+              "RelativeDocumentMoniker": "GlassWarehouseSystem\\CageDashboardWindowB.xaml.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\CageDashboardWindowB.xaml.cs",
+              "RelativeToolTip": "GlassWarehouseSystem\\CageDashboardWindowB.xaml.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAewA8BAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T07:36:44.97Z"
+              "WhenOpened": "2026-05-21T07:42:41.527Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "SystemSettingsWindow.xaml.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\SystemSettingsWindow.xaml.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\SystemSettingsWindow.xaml.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\SystemSettingsWindow.xaml.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\SystemSettingsWindow.xaml.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAywAkAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T07:38:42.167Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "LocalSystemSettings.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Config\\LocalSystemSettings.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Config\\LocalSystemSettings.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Config\\LocalSystemSettings.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\Config\\LocalSystemSettings.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAABBwBsAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T06:48:58.84Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "LocalSystemConfigService.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Config\\LocalSystemConfigService.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Config\\LocalSystemConfigService.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Config\\LocalSystemConfigService.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\Config\\LocalSystemConfigService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T06:49:08.481Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "RedisHelper.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\RedisHelper.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\RedisHelper.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\RedisHelper.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\Services\\RedisHelper.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAIwBYAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T05:39:36.306Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 43,
               "Title": "CageFinder.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\CageFinder.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\CageFinder.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\CageFinder.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\CageFinder.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\CageFinder.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Services\\CageFinder.cs",
               "ViewState": "AgIAAGIAAAAAAAAAAAApwGMAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -318,23 +695,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CacheQueryService.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\CacheQueryService.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\CacheQueryService.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\CacheQueryService.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\Services\\CacheQueryService.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAiwA8AAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T05:47:17.302Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 46,
               "Title": "OtherModel.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\OtherModel.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\OtherModel.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\OtherModel.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\OtherModel.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\OtherModel.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Models\\OtherModel.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAAACYAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -342,35 +707,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\App.xaml.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\App.xaml.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\App.xaml.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\App.xaml.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-20T07:40:49.792Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AppConfig.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Config\\AppConfig.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Config\\AppConfig.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Config\\AppConfig.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\Config\\AppConfig.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-12T09:00:25.534Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 47,
               "Title": "MaterialStatus.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\MaterialStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\MaterialStatus.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\MaterialStatus.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\MaterialStatus.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\MaterialStatus.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Models\\MaterialStatus.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -378,11 +719,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 45,
               "Title": "RelayCommand.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\RelayCommand.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\RelayCommand.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\RelayCommand.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Models\\RelayCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -390,11 +731,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 44,
               "Title": "OutboundTaskModels.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\OutboundTaskModels.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\OutboundTaskModels.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\OutboundTaskModels.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\OutboundTaskModels.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\OutboundTaskModels.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Models\\OutboundTaskModels.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -402,11 +743,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 33,
               "Title": "config_final.txt",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\config_final.txt",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\config_final.txt",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\config_final.txt",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\config_final.txt",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\config_final.txt",
               "RelativeToolTip": "GlassWarehouseSystem\\config_final.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
@@ -414,47 +755,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "OutboundService.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\OutboundService.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\OutboundService.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\OutboundService.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\Services\\OutboundService.cs",
-              "ViewState": "AgIAAHIAAAAAAAAAAAAwwIgAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-26T10:34:17.997Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Layer.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\Layer.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\Layer.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\Layer.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\Models\\Layer.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAA1wA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-23T09:02:56.313Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "InboundService.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\InboundService.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\InboundService.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\InboundService.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\Services\\InboundService.cs",
-              "ViewState": "AgIAAF0CAAAAAAAAAAAMwHACAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-21T06:56:18.876Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 49,
               "Title": "Config.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\Config.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Config.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\Config.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\Config.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Config.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Models\\Config.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAADwvxUAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -462,34 +767,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "OutboundWindow.xaml.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\OutboundWindow.xaml.cs",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\OutboundWindow.xaml.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\OutboundWindow.xaml.cs",
-              "RelativeToolTip": "GlassWarehouseSystem\\OutboundWindow.xaml.cs",
-              "ViewState": "AgIAAG0AAAAAAAAAAAAawIAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-23T01:45:40.408Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "OutboundWindow.xaml",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\OutboundWindow.xaml",
-              "RelativeDocumentMoniker": "GlassWarehouseSystem\\OutboundWindow.xaml",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\OutboundWindow.xaml",
-              "RelativeToolTip": "GlassWarehouseSystem\\OutboundWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-08T01:50:36.188Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 34,
               "Title": "config_result.txt",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\config_result.txt",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\config_result.txt",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\config_result.txt",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\config_result.txt",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\config_result.txt",
               "RelativeToolTip": "GlassWarehouseSystem\\config_result.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
@@ -497,22 +779,22 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 27,
               "Title": "App.xaml",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\App.xaml",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\App.xaml",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\App.xaml",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\App.xaml",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\App.xaml",
               "RelativeToolTip": "GlassWarehouseSystem\\App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-05-12T09:00:15.006Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 48,
               "Title": "PrintWindowDraggable_Improved.xaml.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\PrintWindowDraggable_Improved.xaml.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAtwB0AAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -520,35 +802,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 21,
               "Title": "Material.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\Material.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Material.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\Material.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\Material.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Material.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Models\\Material.cs",
-              "ViewState": "AgIAAHgAAAAAAAAAAADwv4sAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-12T03:12:43.479Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 22,
               "Title": "Order.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\Order.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Order.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Models\\Order.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Models\\Order.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Models\\Order.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wB8AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-23T07:12:39.091Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 50,
               "Title": "ShiftService.cs",
-              "DocumentMoniker": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\ShiftService.cs",
+              "DocumentMoniker": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\ShiftService.cs",
               "RelativeDocumentMoniker": "GlassWarehouseSystem\\Services\\ShiftService.cs",
-              "ToolTip": "D:\\Glass\\5.14\\GlassWarehouseSystem\\GlassWarehouseSystem\\Services\\ShiftService.cs",
+              "ToolTip": "C:\\Users\\Wrst\\Desktop\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem_\u5408\u5E76\\GlassWarehouseSystem\\Services\\ShiftService.cs",
               "RelativeToolTip": "GlassWarehouseSystem\\Services\\ShiftService.cs",
               "ViewState": "AgIAABUAAAAAAAAAAIAzwBsAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

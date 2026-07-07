@@ -1,6 +1,7 @@
 using GlassWarehouseSystem.Config;
 using GlassWarehouseSystem.Data;
 using GlassWarehouseSystem.Services;
+using GlassWarehouseSystem.Services.License;
 using MySqlConnector;
 using System;
 using System.Windows;
@@ -21,10 +22,33 @@ namespace GlassWarehouseSystem
         {
             base.OnStartup(e);
 
+            // [开机第一检查项]：授权验证——优先静默验证本地已保存的授权码；
+            // 验证失败或无已保存授权码时，弹出 LicenseWindow 让用户手动输入授权码。
+            // 用户取消（DialogResult != true）则直接退出程序，阻止未授权使用。
+            var savedLicense = LicenseStorageService.TryLoadLicense();
+            bool isLicenseValid = savedLicense != null &&
+                                  LicenseVerifier.TryVerify(savedLicense, out _, out _);
+
+            if (!isLicenseValid)
+            {
+                // 防止 LicenseWindow 关闭时触发 WPF 默认的"最后一个窗口关闭自动退出"机制
+                ShutdownMode = ShutdownMode.OnExplicitShutdown;
+                
+                var licenseWindow = new LicenseWindow();
+                bool? licenseResult = licenseWindow.ShowDialog();
+                
+                // 授权验证完成后恢复正常的关闭模式（主窗口关闭时退出）
+                ShutdownMode = ShutdownMode.OnMainWindowClose;
+                
+                if (licenseResult != true)
+                {
+                    Shutdown();
+                    return;
+                }
+            }
+
             try
             {
-                // [开机第一检查项]：系统启动自裁校验——拦截不被名单包含授信的机壳中拷贝使用的人引发灾难崩溃禁止启动保护自己程序代码资源被分发。
-
                 // [开机第二预支项]：准备加载全部关键性的系统核心映射资料参数。由于此刻框架EF Core还没预热可能会耗时，于是使用极基础 ADO 连接直杀MySQL核心读。
                 using var conn = new MySqlConnection(WarehouseDbContext.ConnectionString);
                 conn.Open(); // 打通连接
@@ -50,13 +74,38 @@ namespace GlassWarehouseSystem
                     "初始化错误",
                     MessageBoxButton.OK,
                     MessageBoxImage.Error);
+
+                // 让它把真实的病因写到 D 盘的错误文本里，不再使用会崩溃的 WPF 弹窗
+                System.IO.File.WriteAllText("D:\\运行报错原因.txt", ex.ToString());
+                Environment.Exit(0);
+
                 Shutdown();
                 return;
             }
 
-            // 安全扫清全部险避核验且基础配置备好，正式分配新建第一个承认为主的上位操控视图并启动主视域窗口拉扯应用进行挂靠，交出控棒给 InboundWindow。
-            var mainWindow = new InboundWindow();
-            mainWindow.Show();
+            // 同时启动入笼与出笼两个窗口，左右并排显示，便于操作员同时监控两条流程。
+            // MainWindow 设为入笼窗口，关闭它即触发应用退出；出笼窗口作为附属窗口同步关闭。
+            var inboundWindow = new InboundWindow();
+            var outboundWindow = new OutboundWindow();
+
+            // 设为手动定位以避免被 WindowStartupLocation 默认居中覆盖
+            inboundWindow.WindowStartupLocation  = WindowStartupLocation.Manual;
+            outboundWindow.WindowStartupLocation = WindowStartupLocation.Manual;
+
+            // 按主屏幕工作区左右并排：入笼居左、出笼居右
+            var workArea = SystemParameters.WorkArea;
+            inboundWindow.Left  = workArea.Left;
+            inboundWindow.Top   = workArea.Top;
+            outboundWindow.Left = workArea.Left + workArea.Width / 2;
+            outboundWindow.Top  = workArea.Top;
+
+            MainWindow = inboundWindow;
+            ShutdownMode = ShutdownMode.OnMainWindowClose;
+
+            inboundWindow.Closed += (_, _) => outboundWindow.Close();
+
+            inboundWindow.Show();
+            outboundWindow.Show();
         }
     }
 }

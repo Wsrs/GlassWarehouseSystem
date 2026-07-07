@@ -1,11 +1,8 @@
 {
   "ExpandedNodes": [
     "",
-    "\\GlassWarehouseSystem",
-    "\\GlassWarehouseSystem\\bin\\Debug",
-    "\\GlassWarehouseSystem\\obj\\Debug",
-    "\\GlassWarehouseSystem\\obj\\Release"
+    "\\GlassWarehouseSystem"
   ],
-  "SelectedNode": "\\GlassWarehouseSystem\\Data",
+  "SelectedNode": "\\GlassWarehouseSystem.slnx",
   "PreviewInSolutionExplorer": false
 }

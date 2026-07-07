@@ -8,7 +8,16 @@
     "DbUser": "root",
     "DbPassword": "123456"
   },
-  "PlcConnections": [],
+  "PlcConnections": [
+    {
+      "Id": 1,
+      "Name": "PLC1",
+      "PlcIp": "192.168.1.8",
+      "Type": "ModbusTcp",
+      "Rack": 0,
+      "Slot": 1
+    }
+  ],
   "LabelPrinter": {
     "PrinterName": "",
     "BatchPrint": true,

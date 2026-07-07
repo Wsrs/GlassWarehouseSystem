@@ -3,79 +3,77 @@
 namespace GlassWarehouseSystem.ViewModels
 {
     /// <summary>
-    /// 计划查询专用视图模型
-    /// 严格对接数据库：Materials 表 (Status=0) 与 Orders 表 (Status=0/1)
+    /// 历史物料查询专用视图模型（严格对接 HistoryMaterial 与 Orders 联查）
     /// </summary>
     public class QueryMaterialViewModel
     {
-        // UI 显示辅助：行号
-        public int RowNo { get; set; }
+        // ==========================================
+        // 1. UI 辅助字段
+        // ==========================================
+        public int RowNo { get; set; }        // 行号
+        public int Quantity { get; set; } = 1; // 数量
 
-        // --- 对应 Materials 表字段 ---
 
-        /// <summary>
-        /// 玻璃唯一标识 (对应数据库 GlassID)
-        /// </summary>
-        public string ID { get; set; }
+        // ==========================================
+        // 2. 100% 对接 HistoryMaterial 历史表的字段
+        // ==========================================
 
-        /// <summary>
-        /// 产品名称 (对应数据库 ProductName)
-        /// </summary>
-        public string Name { get; set; }
+        /// <summary>对应 Column("HistoryID") 的 Id</summary>
+        public int HistoryID { get; set; }
+
+        public string GlassID { get; set; } = string.Empty;
+
+        public string? OrderID { get; set; }
+
+        public string? OrderName { get; set; }
+
+        public string? ProductName { get; set; }
 
         public float Length { get; set; }
 
         public float Width { get; set; }
 
-        /// <summary>
-        /// 玻璃厚度 (对应数据库 Thickness)
-        /// </summary>
         public float Thickness { get; set; }
 
-        /// <summary>
-        /// 当前所在层 (对应数据库 CurrentLayer)
-        /// </summary>
-        public string ModelNo { get; set; }
+        public int? Status { get; set; }
 
-        /// <summary>
-        /// 入笼时间 (对应数据库 InboundTime)
-        /// </summary>
-        public DateTime InboundTime { get; set; }
+        public bool? IsDamaged { get; set; }
 
+        /// <summary>对应 Column("CurrentCage") 的 CageCode</summary>
+        public string? CurrentCage { get; set; }
 
-        // --- 对应 Orders 表字段 ---
-        public int   SequenceID { get; set; }
-        /// <summary>
-        /// 客户名称 (对应数据库 CustomerName)
-        /// </summary>
-        public string ClientName { get; set; }
+        /// <summary>对应 Column("CurrentLayer") 的 LayerNo</summary>
+        public int? CurrentLayer { get; set; }
 
-        /// <summary>
-        /// 客户原始订单编号 (对应数据库 OrderNo)
-        /// </summary>
-        public string OrderCard { get; set; }
+        public int SlotNo { get; set; }
 
-        /// <summary>
-        /// 流程卡号 (对应数据库 FlowCardNo)
-        /// </summary>
-        public string FlowCardNo { get; set; }
+        public DateTime InboundTime { get; set; }    // 设为不可空，方便前端排序/筛选
+
+        public DateTime? OutboundTime { get; set; }
+
+        public DateTime? ArchiveTime { get; set; }
+
+        public string? OutboundBatchNo { get; set; }
+
+        public string? GroupID { get; set; }
+
+        public string? ErrorMessage { get; set; }
 
 
-        // --- UI 逻辑补充字段 (数据库无对应则赋默认值) ---
+        // ==========================================
+        // 3. 对应 Orders 表联查出来的真实字段
+        // ==========================================
 
-        /// <summary>
-        /// 产品组/分类
-        /// </summary>
-        public string ProductGroup { get; set; }
+        /// <summary>订单表自增Id (订序)</summary>
+        public int SequenceID { get; set; }
 
-        /// <summary>
-        /// 组名
-        /// </summary>
-        public string GroupName { get; set; }
+        /// <summary>来自 Orders 表的真实客户名称</summary>
+        public string? CustomerName { get; set; }
 
-        /// <summary>
-        /// 数量 (默认通常为 1)
-        /// </summary>
-        public int Quantity { get; set; }
+        /// <summary>来自 Orders 表的真实订单号</summary>
+        public string? OrderNo { get; set; }
+
+        /// <summary>来自 Orders 表的真实流程卡号</summary>
+        public string? FlowCardNo { get; set; }
     }
 }

@@ -58,6 +58,9 @@
                     <DatePicker x:Name="dtStart" Width="180" Margin="5,0" SelectedDate="{x:Static sys:DateTime.Now}"/>
                     <TextBlock Text="至" VerticalAlignment="Center" Margin="38,0" FontSize="14"/>
                     <DatePicker x:Name="dtEnd" Width="180" Margin="5,0" SelectedDate="{x:Static sys:DateTime.Now}"/>
+
+                    <TextBlock Text="物料状态" Width="70" VerticalAlignment="Center" Margin="45,0,5,0"/>
+                    <TextBox x:Name="txtStatus" Width="100" Margin="5,0" Height="19"/>
                 </StackPanel>
             </Grid>
         </GroupBox>
@@ -69,16 +72,25 @@
 
         <DataGrid x:Name="dgMaterial" Grid.Row="3" AutoGenerateColumns="False" IsReadOnly="True" HeadersVisibility="Column" Background="#D3D3D3">
             <DataGrid.Columns>
-                <DataGridTextColumn Header="序号" Binding="{Binding RowNo}" Width="60"/>
-                <DataGridTextColumn Header="ID" Binding="{Binding ID}" Width="120"/>
-                <DataGridTextColumn Header="名称" Binding="{Binding Name}" Width="150"/>
-                <DataGridTextColumn Header="产品分组" Binding="{Binding ProductGroup}" Width="100"/>
-                <DataGridTextColumn Header="长边" Binding="{Binding Length}" Width="80"/>
-                <DataGridTextColumn Header="短边" Binding="{Binding Width}" Width="80"/>
-                <DataGridTextColumn Header="客户名称" Binding="{Binding ClientName}" Width="120"/>
-                <DataGridTextColumn Header="分组名称" Binding="{Binding GroupName}" Width="120"/>
-                <DataGridTextColumn Header="楼层号" Binding="{Binding ModelNo}" Width="100"/>
-               
+                <DataGridTextColumn Header="序号" Binding="{Binding RowNo}" Width="50"/>
+
+                <DataGridTextColumn Header="历史ID" Binding="{Binding HistoryID}" Width="80"/>
+                <DataGridTextColumn Header="小片ID" Binding="{Binding GlassID}" Width="110"/>
+                <DataGridTextColumn Header="订单号" Binding="{Binding OrderNo}" Width="120"/>
+                <DataGridTextColumn Header="订单名称" Binding="{Binding OrderName}" Width="130"/>
+                <DataGridTextColumn Header="产品名称" Binding="{Binding ProductName}" Width="130"/>
+                <DataGridTextColumn Header="长边" Binding="{Binding Length}" Width="70"/>
+                <DataGridTextColumn Header="短边" Binding="{Binding Width}" Width="70"/>
+
+                <DataGridTextColumn Header="厚度" Binding="{Binding Thickness}" Width="80"/>
+                <DataGridTextColumn Header="物料状态" Binding="{Binding Status}" Width="80"/>
+
+                <DataGridTextColumn Header="当前笼" Binding="{Binding CurrentCage}" Width="100"/>
+                <DataGridTextColumn Header="当前层号" Binding="{Binding CurrentLayer}" Width="100"/>
+                <DataGridTextColumn Header="槽位号" Binding="{Binding SlotNo}" Width="80"/>
+
+                <DataGridTextColumn Header="分组ID" Binding="{Binding GroupID}" Width="100"/>
+
                 <DataGridTextColumn Header="流程卡号" Binding="{Binding FlowCardNo}" Width="*"/>
             </DataGrid.Columns>
         </DataGrid>
